@@ -1,3 +1,7 @@
+/* Fuentes propias (Newsreader y Public Sans, licencia OFL en fuentes/LICENCIAS.txt): sin peticiones a Google. */
+@font-face{font-family:"Newsreader";src:url(fuentes/newsreader-600.woff2) format("woff2");font-weight:500 700;font-display:swap}
+@font-face{font-family:"Public Sans";src:url(fuentes/public-sans-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Public Sans";src:url(fuentes/public-sans-latin-600-normal.woff2) format("woff2");font-weight:600 700;font-display:swap}
 /* NacenEmpresas · tinta de registro sobre papel frío; un único elemento memorable: el "pliego" */
 :root{
   --papel:#F4F6F5; --hoja:#FFFFFF; --tinta:#14213D; --tinta-2:#4A5672; --filete:#D9DEE3;
@@ -143,3 +147,7 @@ summary{cursor:pointer;font-weight:600}
   .calc{grid-template-columns:1fr}
   .tabla .ocultable{display:none}
 }
+.saltar{position:absolute;left:1rem;top:-5rem;z-index:20;padding:.7rem 1.1rem;background:var(--tinta);color:var(--papel);border-radius:0 0 8px 8px}
+.saltar:focus{top:0;color:var(--papel)}
+main:focus{outline:0}
+.pie nav a,.migas a{display:inline-block;min-height:24px}
